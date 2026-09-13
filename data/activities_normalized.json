@@ -72190,5 +72190,29 @@
     "start_date_local": "2026-09-12T08:55:30",
     "type": "Yoga",
     "year": 2026
+  },
+  {
+    "date": "2026-09-12",
+    "distance": 835.9500122070312,
+    "elevation_gain": 80.0,
+    "id": "24339018102",
+    "moving_time": 723.0,
+    "raw_activity_type": "hiking",
+    "raw_type": "hiking",
+    "start_date_local": "2026-09-12T15:58:38",
+    "type": "Hike",
+    "year": 2026
+  },
+  {
+    "date": "2026-09-13",
+    "distance": 8167.43994140625,
+    "elevation_gain": 148.0,
+    "id": "24346766684",
+    "moving_time": 3006.3809814453125,
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2026-09-13T06:54:40",
+    "type": "Run",
+    "year": 2026
   }
 ]
